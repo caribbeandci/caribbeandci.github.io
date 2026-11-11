@@ -41,9 +41,10 @@ To view an interactive version of the maps the Tableau Dashboard can be access o
 
 # How to access the repository
 This repository can be access in two ways:
-The first option is by checking below on this website the list of references, databases and websites (which includes links for direct access). The second option is by opening the public document available on this
-[link](https://docs.google.com/spreadsheets/d/1Zdjk6D-FWdcXfw-etrk46iC5y6dBT4MA88TSz4rz8nk/edit?usp=sharing) which has a list of all the files, websites and databases of the project repository, so you can use a filter for each column or search, 
-as you can see in the next step by step images:
+The first option is by checking below on this website the list of references, databases and websites (which includes links for direct access). The second option is by opening the public document available on both of the next links:
+[Google document link](https://docs.google.com/spreadsheets/d/1Zdjk6D-FWdcXfw-etrk46iC5y6dBT4MA88TSz4rz8nk/edit?usp=sharing) or [NextCloud folder link](https://secretariat.iccat.online/index.php/s/DLbJ62LTN4fYPpX) 
+
+Both have a list of all the files, websites and databases of the project repository, so you can use a filter for each column or search. An example is presented in the next step by step images:
 ![Step 1](docs/assets/css/Step1.png)
 
 ![Step 2](docs/assets/css/Step2.png)
