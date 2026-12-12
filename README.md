@@ -94,8 +94,12 @@ Vallès, H. & S. Varsamos. (2023). Caribbean Regional Management Plan for the An
 Access to this section of the project document repository is private and will follow guidance
 provided by the TOR in the call for proposals and only modified upon consultation with 
 SCRS officers and the ICCAT secretariat. 
-[NextCloud repository:](https://secretariat.iccat.online/index.php/s/DLbJ62LTN4fYPpX)
-[Data by country (folder with files. To visualize them properly, they must be dowloaded and open locally):](https://drive.google.com/drive/folders/1Ofgjw6rPktf5zTUUfXBVaYr9JlRYyh5i?usp=drive_link)
+
+## Files 
+[NextCloud repository](https://secretariat.iccat.online/index.php/s/DLbJ62LTN4fYPpX)
+
+## Data by country
+[Access to data bases from the Project](https://drive.google.com/drive/folders/1Ofgjw6rPktf5zTUUfXBVaYr9JlRYyh5i?usp=drive_link) Private folder with data files (access must be requested to caribbeandci@gmail.com). To visualize them properly, they must be dowloaded and open locally.
 
 For more information or comments, please write an email to: caribbeandci@gmail.com
 Updated: December 2026
