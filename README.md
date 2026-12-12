@@ -90,8 +90,9 @@ Mourato B.L., Hazin H., Hazin F., Travassos P., & Amorim A.F. (2018). Assessing 
 Vallès, H. & S. Varsamos. (2023). Caribbean Regional Management Plan for the Anchored Fish Aggregating Device (aFAD) Fishery. Bridgetown, FAO. 46 pp. [link of access](https://openknowledge.fao.org/server/api/core/bitstreams/57ab4d75-2e80-480f-b2ed-661f855223c4/content)
 
 
-## Reports and results generated during Phase 01 and 02 of this project
+# Reports and results generated during Phase 01 and 02 of this project
 [NextCloud repository:](https://secretariat.iccat.online/index.php/s/DLbJ62LTN4fYPpX)
+[Data by country:](https://drive.google.com/drive/folders/1Ofgjw6rPktf5zTUUfXBVaYr9JlRYyh5i?usp=drive_link)
 Access to this section of the project document repository is private and will follow guidance
 provided by the TOR in the call for proposals and only modified upon consultation with 
 SCRS officers and the ICCAT secretariat. 
