@@ -99,7 +99,7 @@ SCRS officers and the ICCAT secretariat.
 [NextCloud repository](https://secretariat.iccat.online/index.php/s/DLbJ62LTN4fYPpX)
 
 ## Data by country
-[Access to data bases from the Project](https://drive.google.com/drive/folders/1Ofgjw6rPktf5zTUUfXBVaYr9JlRYyh5i?usp=drive_link) Private folder with data files (access must be requested to caribbeandci@gmail.com). To visualize them properly, they must be dowloaded and open locally.
+[Access to data bases from the Project](https://docs.google.com/spreadsheets/d/1jQ0VWyrTg_YTDRZ3Puj9GlbA_FvzSbdWZ3ORuHxbYdM/edit?gid=7860221#gid=7860221) Private file (access must be requested first to caribbeandci@gmail.com). 
 
 For more information or comments, please write an email to: caribbeandci@gmail.com
 Updated: December 2026
